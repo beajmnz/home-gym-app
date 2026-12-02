@@ -1,0 +1,331 @@
+{
+ "settings": {
+  "name": "Plan Rodilla",
+  "subtitle": "Gimnasio en casa · protección rotuliana",
+  "subtitleEn": "Home gym · kneecap protection",
+  "restEx": 60
+ },
+ "exercises": [
+  {
+   "id": "plat",
+   "name": "Activación Estática",
+   "target": "Estabilidad y drenaje",
+   "equip": "Plataforma vibratoria",
+   "sets": 3,
+   "reps": 1,
+   "hold": 45,
+   "restRep": 0,
+   "restSet": 30,
+   "circuit": true,
+   "perSide": false,
+   "angle": 15,
+   "cue": "De pie sobre la plataforma con flexión de 15° en rodillas. No bloquees articulaciones. Frecuencia baja/moderada para despertar la musculatura sin impacto.",
+   "nameEn": "Static Activation",
+   "targetEn": "Stability and drainage",
+   "equipEn": "Vibration platform",
+   "cueEn": "Stand on the platform with knees bent 15°. Do not lock your joints. Low to moderate frequency to wake up the muscles without impact."
+  },
+  {
+   "id": "quad",
+   "name": "Isometría de Cuádriceps",
+   "target": "Refuerzo vasto interno",
+   "equip": "Colchoneta + cojín",
+   "sets": 3,
+   "reps": 10,
+   "hold": 10,
+   "restRep": 5,
+   "restSet": 45,
+   "circuit": true,
+   "perSide": false,
+   "angle": 0,
+   "cue": "Tumbada boca arriba, coloca un cojín arrollado bajo las rodillas o entre ellas. Aprieta empujando hacia abajo/dentro activando fuertemente el cuádriceps sin mover la rótula.",
+   "nameEn": "Quadriceps Isometric",
+   "targetEn": "Inner quad (vastus medialis)",
+   "equipEn": "Mat + cushion",
+   "cueEn": "Lying on your back, place a rolled cushion under or between your knees. Squeeze by pushing down/inward, firmly activating the quadriceps without moving the kneecap."
+  },
+  {
+   "id": "row",
+   "name": "Remo en TRX",
+   "target": "Espalda alta y postura",
+   "equip": "TRX anclado",
+   "sets": 3,
+   "reps": 12,
+   "hold": 0,
+   "restRep": 0,
+   "restSet": 45,
+   "circuit": true,
+   "perSide": false,
+   "angle": 0,
+   "cue": "Sujeta las empuñaduras e inclínate ligeramente hacia atrás. Mantén el cuerpo en tabla rígida y lleva los codos atrás. Cero sobrecarga en la rodilla.",
+   "nameEn": "TRX Row",
+   "targetEn": "Upper back and posture",
+   "equipEn": "Anchored TRX",
+   "cueEn": "Hold the handles and lean back slightly. Keep your body rigid like a plank and pull your elbows back. No load on the knee."
+  },
+  {
+   "id": "bridge",
+   "name": "Puente de Glúteo",
+   "target": "Cadena posterior y cadera",
+   "equip": "Colchoneta / plataforma",
+   "sets": 3,
+   "reps": 12,
+   "hold": 0,
+   "restRep": 0,
+   "restSet": 45,
+   "circuit": true,
+   "perSide": false,
+   "angle": 0,
+   "cue": "Boca arriba, apoya talones en el suelo (o sobre la plataforma apagada). Eleva la cadera apretando glúteos arriba sin arquear la zona lumbar.",
+   "nameEn": "Glute Bridge",
+   "targetEn": "Posterior chain and hips",
+   "equipEn": "Mat / platform",
+   "cueEn": "On your back, heels on the floor (or on the platform, switched off). Lift your hips, squeezing the glutes at the top without arching your lower back."
+  },
+  {
+   "id": "pull",
+   "name": "Jalón al Pecho",
+   "target": "Dorsal ancho y tracción",
+   "equip": "Máquina multiestación",
+   "sets": 3,
+   "reps": 12,
+   "hold": 0,
+   "restRep": 0,
+   "restSet": 45,
+   "circuit": true,
+   "perSide": false,
+   "angle": 0,
+   "cue": "Sentada en la máquina, tira de la barra superior hacia la parte alta del pecho abriendo el torso. Sin estrés articular.",
+   "nameEn": "Lat Pulldown",
+   "targetEn": "Lats and pulling",
+   "equipEn": "Multi-station machine",
+   "cueEn": "Seated at the machine, pull the top bar to your upper chest, opening your torso. No joint stress."
+  },
+  {
+   "id": "press",
+   "name": "Press Pectoral",
+   "target": "Pectoral, tríceps y torso",
+   "equip": "Máquina multiestación",
+   "sets": 3,
+   "reps": 12,
+   "hold": 0,
+   "restRep": 0,
+   "restSet": 45,
+   "circuit": true,
+   "perSide": false,
+   "angle": 0,
+   "cue": "Sentada firmemente con la espalda apoyada. Empuja las empuñaduras hacia adelante con carga moderada. No involucra la rodilla.",
+   "nameEn": "Chest Press",
+   "targetEn": "Chest, triceps and torso",
+   "equipEn": "Multi-station machine",
+   "cueEn": "Sit firmly with your back supported. Push the handles forward with a moderate load. The knee is not involved."
+  },
+  {
+   "id": "clam",
+   "name": "Clamshell (La Almeja)",
+   "target": "Glúteo medio y estabilidad",
+   "equip": "Colchoneta",
+   "sets": 3,
+   "reps": 12,
+   "hold": 0,
+   "restRep": 0,
+   "restSet": 45,
+   "circuit": true,
+   "perSide": true,
+   "angle": 0,
+   "cue": "Tumbada de lado con rodillas flexionadas 90°. Abre la pierna superior como una almeja manteniendo los pies juntos.",
+   "nameEn": "Clamshell",
+   "targetEn": "Glute medius and stability",
+   "equipEn": "Mat",
+   "cueEn": "Lying on your side with knees bent 90°. Open the top leg like a clam, keeping your feet together."
+  },
+  {
+   "id": "trxiso",
+   "name": "Isometría Asistida TRX",
+   "target": "Un cuarto de sentadilla",
+   "equip": "TRX anclado",
+   "sets": 3,
+   "reps": 1,
+   "hold": 20,
+   "restRep": 0,
+   "restSet": 45,
+   "circuit": true,
+   "perSide": false,
+   "angle": 30,
+   "cue": "Agárrate al TRX descargando parte del peso corporal. Inclínate hacia atrás y baja MÁXIMO 30° (una flexión muy leve). Sostén en estático.",
+   "nameEn": "TRX Assisted Isometric",
+   "targetEn": "Quarter squat",
+   "equipEn": "Anchored TRX",
+   "cueEn": "Hold the TRX to take some of your body weight. Lean back and lower 30° AT MOST (a very slight bend). Hold still."
+  },
+  {
+   "id": "bike",
+   "name": "Cardio Bici Estática",
+   "target": "Movilidad y quema calórica",
+   "equip": "Bicicleta estática",
+   "sets": 1,
+   "reps": 1,
+   "hold": 1200,
+   "restRep": 0,
+   "restSet": 0,
+   "circuit": false,
+   "perSide": false,
+   "angle": 0,
+   "cue": "Resistencia MUY BAJA, cadencia constante (70-80 rpm). Sillín alto: pierna extendida al 90-95% en el punto bajo.",
+   "nameEn": "Stationary Bike Cardio",
+   "targetEn": "Mobility and calorie burn",
+   "equipEn": "Stationary bike",
+   "cueEn": "VERY LOW resistance, steady cadence (70-80 rpm). High saddle: leg 90-95% extended at the bottom of the stroke."
+  },
+  {
+   "id": "plat10",
+   "name": "Plataforma Vibratoria 10 min",
+   "target": "Sesión continua",
+   "equip": "Plataforma vibratoria",
+   "sets": 1,
+   "reps": 1,
+   "hold": 600,
+   "restRep": 0,
+   "restSet": 0,
+   "circuit": false,
+   "perSide": false,
+   "angle": 15,
+   "cue": "Rodillas siempre semiflexionadas (15°). NUNCA bloquees la articulación completamente recta.",
+   "nameEn": "Vibration Platform 10 min",
+   "targetEn": "Continuous session",
+   "equipEn": "Vibration platform",
+   "cueEn": "Knees always slightly bent (15°). NEVER lock the joint fully straight."
+  },
+  {
+   "id": "plat15",
+   "name": "Plataforma Vibratoria 15 min",
+   "target": "Sesión continua",
+   "equip": "Plataforma vibratoria",
+   "sets": 1,
+   "reps": 1,
+   "hold": 900,
+   "restRep": 0,
+   "restSet": 0,
+   "circuit": false,
+   "perSide": false,
+   "angle": 15,
+   "cue": "Rodillas siempre semiflexionadas (15°). NUNCA bloquees la articulación completamente recta.",
+   "nameEn": "Vibration Platform 15 min",
+   "targetEn": "Continuous session",
+   "equipEn": "Vibration platform",
+   "cueEn": "Knees always slightly bent (15°). NEVER lock the joint fully straight."
+  }
+ ],
+ "week": [
+  {
+   "day": "Lunes",
+   "plan": "Circuito Fuerza completo + 20 min Bici suave",
+   "items": [
+    "circuito",
+    "bike"
+   ],
+   "note": "",
+   "planEn": "Full strength circuit + 20 min easy bike",
+   "noteEn": ""
+  },
+  {
+   "day": "Martes",
+   "plan": "Paseo suave o Descanso + Plataforma (10 min)",
+   "items": [
+    "plat10"
+   ],
+   "note": "Paseo suave o descanso, además de la plataforma.",
+   "planEn": "Easy walk or rest + Platform (10 min)",
+   "noteEn": "Easy walk or rest, plus the platform."
+  },
+  {
+   "day": "Miércoles",
+   "plan": "Circuito Fuerza completo + Plataforma activada",
+   "items": [
+    "circuito"
+   ],
+   "note": "Plataforma activada: mantén siempre 15° de flexión en las rodillas.",
+   "planEn": "Full strength circuit + Platform switched on",
+   "noteEn": "Platform switched on: always keep your knees bent 15°."
+  },
+  {
+   "day": "Jueves",
+   "plan": "Paseo suave o Descanso Activo",
+   "items": [],
+   "note": "Sin temporizadores hoy. Sal a pasear suave y márcalo al terminar.",
+   "planEn": "Easy walk or active rest",
+   "noteEn": "No timers today. Go for an easy walk and mark it when you finish."
+  },
+  {
+   "day": "Viernes",
+   "plan": "Circuito Fuerza completo + 20 min Bici suave",
+   "items": [
+    "circuito",
+    "bike"
+   ],
+   "note": "",
+   "planEn": "Full strength circuit + 20 min easy bike",
+   "noteEn": ""
+  },
+  {
+   "day": "Sábado",
+   "plan": "Plataforma (15 min) + Cardio Bici suave",
+   "items": [
+    "plat15",
+    "bike"
+   ],
+   "note": "",
+   "planEn": "Platform (15 min) + Easy bike cardio",
+   "noteEn": ""
+  },
+  {
+   "day": "Domingo",
+   "plan": "Descanso Total y Recuperación",
+   "items": [
+    "descanso"
+   ],
+   "note": "Hoy toca descansar. La recuperación también es parte del plan.",
+   "planEn": "Full rest and recovery",
+   "noteEn": "Today is a rest day. Recovery is part of the plan."
+  }
+ ],
+ "rules": [
+  {
+   "title": "Límite de flexión",
+   "text": "NUNCA superes los 30°-45° de flexión. Prohibidas las sentadillas profundas o prensas: evitan el cizallamiento en la rótula.",
+   "kind": "warn",
+   "angle": 38,
+   "today": true,
+   "titleEn": "Flexion limit",
+   "textEn": "NEVER go past 30°-45° of knee bend. No deep squats or leg presses, to avoid shearing on the kneecap."
+  },
+  {
+   "title": "Prohibido en máquina",
+   "text": "No usar extensión de rodillas sentada. Fricciona directamente la rótula y genera máxima compresión en la articulación.",
+   "kind": "warn",
+   "angle": 0,
+   "today": true,
+   "titleEn": "Banned machine",
+   "textEn": "Do not use the seated knee extension. It rubs the kneecap directly and puts maximum compression on the joint."
+  },
+  {
+   "title": "Sillín de bici estática",
+   "text": "Ajusta el sillín ALTO. En el punto más bajo del pedaleo la pierna debe quedar extendida al 90-95%. Cero resistencia pesada; prioriza cadencia fluida.",
+   "kind": "caution",
+   "angle": 0,
+   "today": false,
+   "titleEn": "Bike saddle",
+   "textEn": "Set the saddle HIGH. At the bottom of the pedal stroke the leg should be 90-95% extended. No heavy resistance; keep a smooth cadence."
+  },
+  {
+   "title": "Plataforma vibratoria",
+   "text": "Rodillas siempre semiflexionadas (15°). NUNCA bloquees la articulación completamente recta, para evitar vibración directa al hueso.",
+   "kind": "caution",
+   "angle": 15,
+   "today": false,
+   "titleEn": "Vibration platform",
+   "textEn": "Knees always slightly bent (15°). NEVER lock the joint fully straight, to keep vibration off the bone."
+  }
+ ],
+ "log": {}
+}

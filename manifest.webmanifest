@@ -1,0 +1,16 @@
+{
+  "name": "Home Gym",
+  "short_name": "Home Gym",
+  "description": "Tu plan de gimnasio en casa, con temporizadores y registro. Los ejercicios viven en una hoja de Google.",
+  "lang": "es",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#eef2f6",
+  "theme_color": "#1756c8",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "icon.svg", "sizes": "any", "type": "image/svg+xml" }
+  ]
+}
